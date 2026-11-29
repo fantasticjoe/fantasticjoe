@@ -1,43 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="808" height="176" viewBox="0 0 808 176" role="img" aria-labelledby="title description">
 <title id="title">Languages across my repositories</title>
-<desc id="description">Python: 38.33%; TypeScript: 22.11%; Swift: 15.32%; JavaScript: 8.38%; Jupyter Notebook: 6.3%; HTML: 2.4%; CSS: 2.03%; Other: 5.13%</desc>
+<desc id="description">Python: 37.77%; TypeScript: 22.17%; Swift: 15.36%; JavaScript: 8.79%; Jupyter Notebook: 6.32%; HTML: 2.43%; CSS: 2.03%; Other: 5.12%</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#F3F4F6}.muted{fill:#A6ACCD}</style>
 <rect width="808" height="176" rx="8" fill="#1F222E"/>
 <text x="24" y="30" font-size="14" font-weight="600" style="fill:#53D6CA">Languages</text>
 <text x="784" y="30" text-anchor="end" font-size="12" class="muted">25 languages</text>
 <defs><clipPath id="bar"><rect x="24" y="46" width="760" height="6" rx="3"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="24.000" y="46" width="291.358" height="6" fill="#3572A5"/>
-<rect x="315.308" y="46" width="168.086" height="6" fill="#3178c6"/>
-<rect x="483.344" y="46" width="116.482" height="6" fill="#F05138"/>
-<rect x="599.776" y="46" width="63.738" height="6" fill="#f1e05a"/>
-<rect x="663.464" y="46" width="47.930" height="6" fill="#DA5B0B"/>
-<rect x="711.344" y="46" width="18.290" height="6" fill="#e34c26"/>
-<rect x="729.584" y="46" width="15.478" height="6" fill="#663399"/>
-<rect x="745.012" y="46" width="39.038" height="6" fill="#ededed"/>
+<rect x="24.000" y="46" width="287.131" height="6" fill="#3572A5"/>
+<rect x="311.081" y="46" width="168.559" height="6" fill="#3178c6"/>
+<rect x="479.590" y="46" width="116.798" height="6" fill="#F05138"/>
+<rect x="596.337" y="46" width="66.861" height="6" fill="#f1e05a"/>
+<rect x="663.148" y="46" width="48.087" height="6" fill="#DA5B0B"/>
+<rect x="711.185" y="46" width="18.520" height="6" fill="#e34c26"/>
+<rect x="729.655" y="46" width="15.480" height="6" fill="#663399"/>
+<rect x="745.084" y="46" width="38.966" height="6" fill="#ededed"/>
 </g>
 <circle cx="28" cy="77" r="3" fill="#3572A5"/>
 <text x="40" y="82" font-size="14">Python</text>
-<text x="388" y="82" text-anchor="end" font-size="13" class="muted">38.33%</text>
+<text x="388" y="82" text-anchor="end" font-size="13" class="muted">37.77%</text>
 <circle cx="424" cy="77" r="3" fill="#3178c6"/>
 <text x="436" y="82" font-size="14">TypeScript</text>
-<text x="784" y="82" text-anchor="end" font-size="13" class="muted">22.11%</text>
+<text x="784" y="82" text-anchor="end" font-size="13" class="muted">22.17%</text>
 <circle cx="28" cy="101" r="3" fill="#F05138"/>
 <text x="40" y="106" font-size="14">Swift</text>
-<text x="388" y="106" text-anchor="end" font-size="13" class="muted">15.32%</text>
+<text x="388" y="106" text-anchor="end" font-size="13" class="muted">15.36%</text>
 <circle cx="424" cy="101" r="3" fill="#f1e05a"/>
 <text x="436" y="106" font-size="14">JavaScript</text>
-<text x="784" y="106" text-anchor="end" font-size="13" class="muted">8.38%</text>
+<text x="784" y="106" text-anchor="end" font-size="13" class="muted">8.79%</text>
 <circle cx="28" cy="125" r="3" fill="#DA5B0B"/>
 <text x="40" y="130" font-size="14">Jupyter Notebook</text>
-<text x="388" y="130" text-anchor="end" font-size="13" class="muted">6.3%</text>
+<text x="388" y="130" text-anchor="end" font-size="13" class="muted">6.32%</text>
 <circle cx="424" cy="125" r="3" fill="#e34c26"/>
 <text x="436" y="130" font-size="14">HTML</text>
-<text x="784" y="130" text-anchor="end" font-size="13" class="muted">2.4%</text>
+<text x="784" y="130" text-anchor="end" font-size="13" class="muted">2.43%</text>
 <circle cx="28" cy="149" r="3" fill="#663399"/>
 <text x="40" y="154" font-size="14">CSS</text>
 <text x="388" y="154" text-anchor="end" font-size="13" class="muted">2.03%</text>
 <circle cx="424" cy="149" r="3" fill="#ededed"/>
 <text x="436" y="154" font-size="14">Other</text>
-<text x="784" y="154" text-anchor="end" font-size="13" class="muted">5.13%</text>
+<text x="784" y="154" text-anchor="end" font-size="13" class="muted">5.12%</text>
 </svg>
