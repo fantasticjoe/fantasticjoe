@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="808" height="176" viewBox="0 0 808 176" role="img" aria-labelledby="title description">
 <title id="title">Languages across my repositories</title>
-<desc id="description">Python: 38.75%; TypeScript: 20.7%; Swift: 15.86%; JavaScript: 7.67%; Jupyter Notebook: 6.52%; HTML: 3.59%; CSS: 2.15%; Other: 4.76%</desc>
+<desc id="description">Python: 38.75%; TypeScript: 20.7%; Swift: 15.86%; JavaScript: 7.67%; Jupyter Notebook: 6.52%; HTML: 3.59%; CSS: 2.15%; Other: 4.75%</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#F3F4F6}.muted{fill:#A6ACCD}</style>
 <rect width="808" height="176" rx="8" fill="#1F222E"/>
 <text x="24" y="30" font-size="14" font-weight="600" style="fill:#53D6CA">Languages</text>
 <text x="784" y="30" text-anchor="end" font-size="12" class="muted">26 languages</text>
 <defs><clipPath id="bar"><rect x="24" y="46" width="760" height="6" rx="3"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="24.000" y="46" width="294.550" height="6" fill="#3572A5"/>
-<rect x="318.500" y="46" width="157.370" height="6" fill="#3178c6"/>
-<rect x="475.820" y="46" width="120.586" height="6" fill="#F05138"/>
-<rect x="596.356" y="46" width="58.342" height="6" fill="#f1e05a"/>
-<rect x="654.648" y="46" width="49.602" height="6" fill="#DA5B0B"/>
-<rect x="704.200" y="46" width="27.334" height="6" fill="#e34c26"/>
-<rect x="731.484" y="46" width="16.390" height="6" fill="#663399"/>
-<rect x="747.824" y="46" width="36.226" height="6" fill="#ededed"/>
+<rect x="24.000" y="46" width="294.579" height="6" fill="#3572A5"/>
+<rect x="318.529" y="46" width="157.386" height="6" fill="#3178c6"/>
+<rect x="475.865" y="46" width="120.598" height="6" fill="#F05138"/>
+<rect x="596.413" y="46" width="58.348" height="6" fill="#f1e05a"/>
+<rect x="654.711" y="46" width="49.607" height="6" fill="#DA5B0B"/>
+<rect x="704.268" y="46" width="27.337" height="6" fill="#e34c26"/>
+<rect x="731.555" y="46" width="16.392" height="6" fill="#663399"/>
+<rect x="747.896" y="46" width="36.154" height="6" fill="#ededed"/>
 </g>
 <circle cx="28" cy="77" r="3" fill="#3572A5"/>
 <text x="40" y="82" font-size="14">Python</text>
@@ -39,5 +39,5 @@
 <text x="388" y="154" text-anchor="end" font-size="13" class="muted">2.15%</text>
 <circle cx="424" cy="149" r="3" fill="#ededed"/>
 <text x="436" y="154" font-size="14">Other</text>
-<text x="784" y="154" text-anchor="end" font-size="13" class="muted">4.76%</text>
+<text x="784" y="154" text-anchor="end" font-size="13" class="muted">4.75%</text>
 </svg>
